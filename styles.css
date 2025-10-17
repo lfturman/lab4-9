@@ -25,6 +25,8 @@ p {
   justify-content: center;
 }
 
+/*details*/
+
 #board > div {
   box-sizing: border-box;
   border: 2px solid lightblue;
